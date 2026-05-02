@@ -1,16 +1,21 @@
-# React + Vite
+# EIMS - Education Information Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, full-stack student management portal built with **React (Vite)**, **Tailwind CSS**, and **Node.js** with **MSSQL** integration.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- **Professional Dashboard**: Real-time stats for GPA, Fees, and Enrollment.
+- **Department Analytics**: Visual representation of student counts and gender distribution.
+- **Student Profile**: Detailed view of academic and personal information.
+- **Modern UI**: Clean, minimalist design with Indigo/Violet theme and Glassmorphism sidebar.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend**: React.js, Tailwind CSS (v4), Lucide React Icons.
+- **Backend**: Node.js, Express.js.
+- **Database**: Microsoft SQL Server (MSSQL).
 
-## React Compiler
+## 📦 Installation & Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+```bash
+git clone https://github.com/GimshanMkarunarathna/EIMS.git
+cd EIMS
